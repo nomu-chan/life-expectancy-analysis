@@ -1,0 +1,21 @@
+# Compiled programs
+*.exe
+*.o
+*.obj
+*.out
+/part1
+/part2
+/part3
+/build/
+
+# Local data and reports
+[Ss]o[Gg][Aa]_[Dd][Aa][Tt][Aa][Ss][Ee][Tt].[Tt][Xx][Tt]
+OUTPUT_CHAN_GO.txt
+/demo-run/
+/submitted-output/
+
+# Editor settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
